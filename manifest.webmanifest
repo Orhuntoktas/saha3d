@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Saha 3D",
+  "short_name": "Saha 3D",
+  "description": "Boru test paketlerini 3D gösterir. Proje verisi içermez, dosyayı cihazınızdan seçersiniz.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#13241c",
+  "theme_color": "#13241c",
+  "icons": [
+    { "src": "simge-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "simge-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "simge-maske-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
